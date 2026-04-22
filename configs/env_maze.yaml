@@ -1,0 +1,50 @@
+bounds: [[0, 100], [0, 100], [0, 50]]
+start: [5, 5, 5]
+goal: [95, 95, 45]
+
+obstacles:
+  - type: box
+    center: [25, 25, 25]
+    half_extents: [12, 12, 25]
+  - type: box
+    center: [50, 50, 25]
+    half_extents: [15, 15, 25]
+  - type: box
+    center: [75, 75, 25]
+    half_extents: [12, 12, 25]
+  - type: cylinder
+    center: [25, 75, 25]
+    radius: 8
+    height: 50
+    axis: 'z'
+  - type: cylinder
+    center: [75, 25, 25]
+    radius: 8
+    height: 50
+    axis: 'z'
+  - type: sphere
+    center: [50, 25, 15]
+    radius: 10
+  - type: sphere
+    center: [50, 75, 35]
+    radius: 10
+
+max_iterations: 5000
+goal_sample_rate: 0.1
+search_radius: 10.0
+step_size: 2.0
+goal_threshold: 2.0
+safety_margin: 0.3
+
+adaptive_step:
+  enable: true
+  min_step: 0.5
+  max_step: 3.0
+  obstacle_influence_range: 10.0
+
+multi_strategy:
+  enable: true
+  goal_bias: 0.2
+  apf_weight: 0.7
+  fan_angle_deg: 45
+  fan_prob: 0.5

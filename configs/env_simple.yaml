@@ -1,0 +1,28 @@
+bounds: [[0, 100], [0, 100], [0, 50]]
+start: [10, 10, 10]
+goal: [90, 90, 40]
+
+obstacles:
+  - type: sphere
+    center: [50, 50, 20]
+    radius: 8
+
+max_iterations: 1000
+goal_sample_rate: 0.1
+search_radius: 8.0
+step_size: 2.5
+goal_threshold: 2.0
+safety_margin: 0.2
+
+adaptive_step:
+  enable: true
+  min_step: 0.8
+  max_step: 4.0
+  obstacle_influence_range: 8.0
+
+multi_strategy:
+  enable: true
+  goal_bias: 0.1
+  apf_weight: 0.5
+  fan_angle_deg: 60
+  fan_prob: 0.4
